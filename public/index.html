@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AtendeAI · Central de Atendimento Inteligente</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="favicon.svg" alt="" width="28" height="28" />
+      <div>
+        <strong>AtendeAI</strong>
+        <span>Central de Atendimento Inteligente</span>
+      </div>
+    </div>
+    <div class="engine" id="engine" title="Motor de triagem ativo">carregando…</div>
+  </header>
+
+  <main>
+    <section class="kpis" id="kpis" aria-label="Indicadores"></section>
+
+    <div class="grid">
+      <section class="card" aria-labelledby="sim-title">
+        <h2 id="sim-title">Simular mensagem de cliente</h2>
+        <p class="hint">Digite como um cliente escreveria. Dados como CPF, cartão, e-mail e telefone são mascarados antes de qualquer processamento.</p>
+        <form id="form">
+          <div class="row">
+            <label>Canal
+              <select name="canal">
+                <option value="WHATSAPP">WhatsApp</option>
+                <option value="EMAIL">E-mail</option>
+                <option value="CHAT">Chat</option>
+              </select>
+            </label>
+            <label>Contato
+              <input name="contato" value="5511999990000" required />
+            </label>
+          </div>
+          <label>Mensagem
+            <textarea name="texto" rows="5" required minlength="3" maxlength="5000"></textarea>
+          </label>
+          <div class="examples" id="examples" aria-label="Exemplos"></div>
+          <button type="submit" id="submit">Triar mensagem</button>
+        </form>
+        <div id="result" class="result" hidden></div>
+      </section>
+
+      <section class="card" aria-labelledby="cat-title">
+        <h2 id="cat-title">Chamados por categoria</h2>
+        <div id="bars" class="bars"></div>
+        <h2 class="mt">Filas</h2>
+        <table class="queues" id="queues"></table>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 id="list-title">Fila de chamados</h2>
+        <div class="filters">
+          <select id="f-status" aria-label="Filtrar por status">
+            <option value="">Todos os status</option>
+            <option value="ABERTO">Abertos</option>
+            <option value="EM_ATENDIMENTO">Em atendimento</option>
+            <option value="RESOLVIDO">Resolvidos</option>
+          </select>
+          <select id="f-prio" aria-label="Filtrar por prioridade">
+            <option value="">Todas as prioridades</option>
+            <option value="P1">P1 · Crítica</option>
+            <option value="P2">P2 · Alta</option>
+            <option value="P3">P3 · Média</option>
+            <option value="P4">P4 · Baixa</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="tickets">
+          <thead>
+            <tr><th>Protocolo</th><th>Prioridade</th><th>Resumo</th><th>Categoria</th><th>Fila</th><th>Sentimento</th><th>SLA</th><th>Status</th></tr>
+          </thead>
+          <tbody id="tickets"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <aside class="drawer" id="drawer" hidden aria-label="Detalhe do chamado">
+    <div class="drawer-body" id="drawer-body"></div>
+  </aside>
+
+  <footer>
+    Projeto de portfólio por <a href="https://github.com/Luiz-ESF" target="_blank" rel="noopener">Luiz-ESF</a> ·
+    Node.js · SQLite · Claude API · LGPD by design
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

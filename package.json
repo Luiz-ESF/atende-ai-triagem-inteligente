@@ -1,0 +1,31 @@
+{
+  "name": "atende-ai-triagem-inteligente",
+  "version": "1.0.0",
+  "description": "Central de atendimento com IA: triagem automática de chamados vindos do WhatsApp e e-mail, com mascaramento LGPD, SLA e painel de indicadores.",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning --watch src/server.js",
+    "seed": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning scripts/seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "keywords": [
+    "ia",
+    "claude",
+    "atendimento",
+    "helpdesk",
+    "whatsapp",
+    "lgpd",
+    "sqlite",
+    "automacao"
+  ],
+  "author": "Luiz-ESF (https://github.com/Luiz-ESF)",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0"
+  }
+}

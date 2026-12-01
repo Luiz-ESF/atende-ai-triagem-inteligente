@@ -1,0 +1,68 @@
+[
+  {
+    "id": "KB-001",
+    "titulo": "Segunda via de boleto",
+    "categoria": "FINANCEIRO",
+    "conteudo": "A segunda via do boleto fica em Minha Conta > Financeiro > Faturas. Boletos vencidos são atualizados automaticamente com multa de 2% e juros de 1% ao mês. Também é possível pagar via Pix pelo QR Code da fatura, com compensação imediata."
+  },
+  {
+    "id": "KB-002",
+    "titulo": "Pagamento via Pix não identificado",
+    "categoria": "FINANCEIRO",
+    "conteudo": "Pagamentos via Pix são compensados em até 30 minutos. Se passar desse prazo, peça ao cliente o comprovante com o ID da transação (E2E) e abra conciliação manual no financeiro. Nunca solicite senha ou dados completos do cartão."
+  },
+  {
+    "id": "KB-003",
+    "titulo": "Emissão e reenvio de nota fiscal (NF-e)",
+    "categoria": "FINANCEIRO",
+    "conteudo": "A NF-e é emitida em até 24h após a confirmação do pagamento e enviada ao e-mail cadastrado. O XML e o DANFE ficam em Minha Conta > Notas Fiscais. Correções de razão social ou CNPJ exigem carta de correção (CC-e) em até 30 dias."
+  },
+  {
+    "id": "KB-004",
+    "titulo": "Não consigo acessar / esqueci a senha",
+    "categoria": "SUPORTE_TECNICO",
+    "conteudo": "Oriente a usar 'Esqueci minha senha' na tela de login; o link vale por 30 minutos. Se a conta estiver bloqueada por tentativas, o desbloqueio é automático em 15 minutos. Com autenticação em dois fatores perdida, encaminhar ao Suporte N2 com validação de identidade."
+  },
+  {
+    "id": "KB-005",
+    "titulo": "Sistema fora do ar ou lento",
+    "categoria": "SUPORTE_TECNICO",
+    "conteudo": "Consultar a página de status antes de responder. Se houver incidente aberto, vincular o chamado ao incidente e informar a previsão. Se não houver, coletar navegador, horário, prints e mensagem de erro e escalar ao N2 com prioridade alta."
+  },
+  {
+    "id": "KB-006",
+    "titulo": "Rastreio e atraso de entrega",
+    "categoria": "PEDIDO_ENTREGA",
+    "conteudo": "O código de rastreio é enviado por e-mail e WhatsApp após o despacho. Atrasos de até 3 dias úteis após o prazo são tratados com a transportadora. Acima disso, oferecer reenvio ou reembolso integral, conforme o Código de Defesa do Consumidor."
+  },
+  {
+    "id": "KB-007",
+    "titulo": "Troca e devolução",
+    "categoria": "PEDIDO_ENTREGA",
+    "conteudo": "Compras online têm direito de arrependimento em até 7 dias corridos após o recebimento (art. 49 do CDC), com devolução sem custo. Produtos com defeito têm 30 dias (não duráveis) ou 90 dias (duráveis) para reclamação."
+  },
+  {
+    "id": "KB-008",
+    "titulo": "Cancelamento de assinatura e estorno",
+    "categoria": "CANCELAMENTO",
+    "conteudo": "O cancelamento pode ser feito pelo próprio cliente em Minha Conta > Assinatura, sem multa após a fidelidade. Estornos em cartão aparecem em até 2 faturas; via Pix, em até 5 dias úteis. Antes de cancelar, a Retenção pode oferecer pausa de 60 dias ou downgrade de plano."
+  },
+  {
+    "id": "KB-009",
+    "titulo": "Planos e contratação para empresas",
+    "categoria": "COMERCIAL",
+    "conteudo": "Planos Essencial, Profissional e Enterprise. Empresas com mais de 50 usuários têm desconto progressivo e faturamento por boleto com NF-e. Demonstrações são agendadas pelo time comercial em até 1 dia útil."
+  },
+  {
+    "id": "KB-010",
+    "titulo": "Reclamações no Procon e Reclame Aqui",
+    "categoria": "RECLAMACAO_FORMAL",
+    "conteudo": "Toda menção a Procon, Reclame Aqui, consumidor.gov.br, advogado ou processo deve ir para a Ouvidoria com prioridade crítica. A Ouvidoria responde em até 1 dia útil e tem autonomia para acordo."
+  },
+  {
+    "id": "KB-011",
+    "titulo": "Direitos do titular de dados (LGPD)",
+    "categoria": "PRIVACIDADE_LGPD",
+    "conteudo": "Pedidos de acesso, correção, portabilidade ou exclusão de dados pessoais (art. 18 da LGPD) vão para o Encarregado de Dados (DPO). O prazo de resposta é de até 15 dias. Confirme a identidade do titular antes de qualquer ação."
+  }
+]
